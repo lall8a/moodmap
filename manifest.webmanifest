@@ -1,0 +1,41 @@
+{
+  "name": "MoodMap",
+  "short_name": "MoodMap",
+  "description": "Leia linnas koht vastavalt oma tujule.",
+  "lang": "et",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#faf5e9",
+  "theme_color": "#5f724f",
+  "categories": ["travel", "lifestyle", "social"],
+  "icons": [
+    {
+      "src": "assets/moodmap-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/app.png",
+      "sizes": "642x487",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ]
+}

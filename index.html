@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="et">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#5f724f" />
+    <meta
+      name="description"
+      content="MoodMap aitab leida linnas kohti, mis sobivad sinu meeleolu ja tegevusega."
+    />
+    <title>MoodMap</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="assets/moodmap-icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icon-192.png" />
+    <link rel="stylesheet" href="styles.css?v=6" />
+  </head>
+  <body>
+    <noscript>MoodMap vajab toimimiseks JavaScripti.</noscript>
+    <div class="app-shell">
+      <aside class="rail" aria-label="MoodMap navigeerimine">
+        <a class="brand" href="#kaart" aria-label="MoodMap avaleht">
+          <img src="assets/logo-clean.png" alt="MoodMap" />
+        </a>
+        <nav class="rail-nav" id="desktopNav"></nav>
+        <button class="install-button" id="installApp" type="button" hidden>
+          <span class="icon" data-icon="download"></span>
+          Installi
+        </button>
+      </aside>
+
+      <main class="app-main">
+        <header class="topbar">
+          <a class="top-logo" href="#kaart" aria-label="MoodMap">
+            <img src="assets/logo-clean.png" alt="MoodMap" />
+          </a>
+          <div class="top-copy">
+            <p class="eyebrow">MoodMap rakendus</p>
+            <h1>Päris Eesti kohad sinu tujule.</h1>
+          </div>
+          <button class="icon-button" id="mobileSearchFocus" type="button" aria-label="Ava otsing">
+            <span class="icon" data-icon="search"></span>
+          </button>
+        </header>
+
+        <section class="view" id="appView" aria-live="polite"></section>
+      </main>
+
+      <nav class="bottom-nav" id="mobileNav" aria-label="MoodMap vaated"></nav>
+    </div>
+
+    <script src="app.js?v=6"></script>
+  </body>
+</html>
